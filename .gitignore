@@ -1,0 +1,24 @@
+# KiCad backups
+*-backups/
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.sch-bak
+
+# KiCad local state, caches, autosaves and lock files
+*.kicad_prl
+fp-info-cache
+_autosave-*
+*-autosave*
+\#auto_saved_files\#
+*.lck
+.history/
+
+# Generated exports (can be rebuilt from the project)
+renders/*.step
+*.net
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

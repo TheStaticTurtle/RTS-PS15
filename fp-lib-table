@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "LP-56-425") (type "KiCad") (uri "${KIPRJMOD}/lib/LP-56-425/LP-56-425.Library") (options "") (descr ""))
+)
